@@ -21,6 +21,18 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    id: 'sauce',
+    company: 'Sauce',
+    role: 'AI Transformation Engineer',
+    roleType: 'ai',
+    url: 'https://bar-for-sauce.vercel.app',
+    domain: 'getsauce.com',
+    accent: '#E81622',
+    tagline:
+      'The commission-free delivery platform rebuilt around the hand-drawn blob that dots their wordmark, reused as every bullet and node, with their alternating feature rows recast as one engineer carrying an ops problem from vague complaint to production.',
+    appliedOn: '2026-07-26',
+  },
+  {
     id: 'appwork',
     company: 'AppWork',
     role: 'AI Enablement Engineer',
