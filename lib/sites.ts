@@ -21,6 +21,19 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    id: 'investing',
+    company: 'Investing.com',
+    role: 'Full-Stack Developer',
+    roleType: 'fullstack',
+    url: 'https://bar-for-investing.vercel.app',
+    domain: 'investing.com',
+    accent: '#FF6B00',
+    tile: '#222222',
+    tagline:
+      'The finance portal rebuilt from its own homepage: the black-on-grid hero, the lime-to-blue chart redrawn with my own work as the series, and their red-and-green quote table turned into an honest read of what I have shipped and what I have not.',
+    appliedOn: '2026-07-26',
+  },
+  {
     id: 'sauce',
     company: 'Sauce',
     role: 'AI Transformation Engineer',
