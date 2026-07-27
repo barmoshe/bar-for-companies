@@ -21,6 +21,19 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    id: 'playeola',
+    company: 'PlayEola',
+    role: 'Full Stack Engineer',
+    roleType: 'fullstack',
+    url: 'https://bar-for-playeola.vercel.app',
+    domain: 'playeola.com',
+    accent: '#EAA338',
+    tile: '#0C0C0E',
+    tagline:
+      'The AI-native slot studio rebuilt as its own broadcast: a NOW SHOWING reel cycling my shipped projects, an on-air monitor streaming a Claude Code session, their volatility bars turned into honest depth meters, and the release slate recast as my career record.',
+    appliedOn: '2026-07-27',
+  },
+  {
     id: 'investing',
     company: 'Investing.com',
     role: 'Full-Stack Developer',
