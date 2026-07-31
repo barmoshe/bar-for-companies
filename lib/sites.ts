@@ -21,6 +21,19 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    id: 'bridgify',
+    company: 'Bridgify',
+    role: 'Full Stack Next.js Developer',
+    roleType: 'fullstack',
+    url: 'https://bar-for-bridgify.vercel.app',
+    domain: 'bridgify.io',
+    accent: '#F59E0B',
+    tile: '#0F172A',
+    tagline:
+      'Not a pitch page but a working white-label marketplace in their own slate-and-amber language: one catalogue priced and re-skinned under three partner brands from database columns, a partner console writing back through server actions, and every hand-written query printed beside its live query plan.',
+    appliedOn: '2026-07-31',
+  },
+  {
     id: 'playeola',
     company: 'PlayEola',
     role: 'Full Stack Engineer',
