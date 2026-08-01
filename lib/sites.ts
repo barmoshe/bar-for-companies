@@ -795,7 +795,7 @@ export const SITES: Site[] = [
     url: 'https://bar-for-honeybook.vercel.app',
     domain: 'honeybook.com',
     accent: '#FFFA56',
-    tagline: 'The pattern-setter: their clientflow look, my work grid.',
+    tagline: 'A working smart file: choose, sign, pay, with the invoice genuinely locked until the contract is signed. Go rules engine, Postgres, live query plans.',
     appliedOn: '2026-07-04',
   },
   {
