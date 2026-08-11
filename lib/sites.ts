@@ -21,6 +21,18 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    id: 'aimee',
+    company: 'Aimee',
+    role: 'Developer, agentic AI',
+    roleType: 'ai',
+    url: 'https://bar-for-aimee.vercel.app',
+    domain: 'hireaimee.com',
+    accent: '#08319D',
+    tagline:
+      "Their listed site is a GoDaddy placeholder, so the brand was sampled straight out of their LinkedIn logo and creatives: the grainy blue-to-sand mesh, the accent full stop that ends every Aimee line, and the placeholder hero's mountains redrawn as the shape of one orchestrated run.",
+    appliedOn: '2026-08-11',
+  },
+  {
     id: 'bridgify',
     company: 'Bridgify',
     role: 'Full Stack Next.js Developer',
