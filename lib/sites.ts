@@ -21,6 +21,18 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    id: 'shahar',
+    company: 'Shahar Bar · SBS Games',
+    role: 'AI builder via cv@shahar.bar',
+    roleType: 'ai',
+    url: 'https://bar-for-shahar.vercel.app',
+    domain: 'sbsgames.dev',
+    accent: '#0FB4CC',
+    tagline:
+      'The SBS Games school page turned into a game in Hebrew: my builds as its course cards, an XP bar that levels a visitor from apprentice to builder, and a boss level that answers his CV-agent questions.',
+    appliedOn: '2026-12-06',
+  },
+  {
     id: 'aimee',
     company: 'Aimee',
     role: 'Developer, agentic AI',
