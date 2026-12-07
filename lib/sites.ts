@@ -21,18 +21,6 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
-    id: 'pulsar',
-    company: 'PulsarERP',
-    role: 'Sales and marketing, then development',
-    roleType: 'ai',
-    url: 'https://bar-for-pulsar.vercel.app',
-    domain: 'pulsarerp.com',
-    accent: '#C8401A',
-    tagline:
-      "PulsarERP's warm-paper Hebrew page rebuilt around its product window, where the hiring post is read against my background and each requirement comes back with its source.",
-    appliedOn: '2026-12-07',
-  },
-  {
     id: 'shahar',
     company: 'Shahar Bar · SBS Games',
     role: 'AI builder via cv@shahar.bar',
