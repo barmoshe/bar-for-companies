@@ -21,6 +21,18 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    id: 'stencil',
+    company: 'Stencil',
+    role: 'Platform Engineer, Agents',
+    roleType: 'ai',
+    url: 'https://stencil.bar-builds.com',
+    domain: 'hellostencil.com',
+    accent: '#0C0C0C',
+    tagline:
+      "Stencil's prompt-box homepage rebuilt around Fretboard, the app I built on Stencil, and the loop of Claude Code agents that kept shipping it.",
+    appliedOn: '2026-12-14',
+  },
+  {
     id: 'pulsar',
     company: 'PulsarERP',
     role: 'Sales and marketing, then development',
