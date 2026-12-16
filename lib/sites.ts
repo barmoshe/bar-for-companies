@@ -21,6 +21,18 @@ export type Site = {
 
 export const SITES: Site[] = [
   {
+    id: 'variant',
+    company: 'Variant',
+    role: 'AI Engineer',
+    roleType: 'ai',
+    url: 'https://variant.bar-builds.com',
+    domain: 'variantnow.com',
+    accent: '#E0401C',
+    tagline:
+      "Variant's dark-teal homepage rebuilt around agents that ship finished work: Fretboard's run report, a narration turned into a video, and every version of my own ad page counted against its visits.",
+    appliedOn: '2026-12-16',
+  },
+  {
     id: 'stencil',
     company: 'Stencil',
     role: 'Platform Engineer, Agents',
